@@ -1,0 +1,1 @@
+[API views](https://github.com/hypothesis/h/blob/master/h/api/views.py) in h. Look up if unsure how to handle client side behavior.
