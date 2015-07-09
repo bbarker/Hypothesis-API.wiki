@@ -4,7 +4,7 @@ A good source of examples are in the test directories:
 
 ## Search
 
-## Retrieve all results
+### Retrieve all results
 
 This can be done by passing `limit => 'Infinity'`:
 
